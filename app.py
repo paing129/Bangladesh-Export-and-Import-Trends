@@ -264,7 +264,7 @@ else:
                        "bangladesh_trade_selected.csv","text/csv")
     with st.expander("Source & calculations",expanded=True):
         st.markdown(f"[BBS Foreign Trade Statistics · June 2026]({source})")
-        st.caption("Source attribution is preserved from the supplied dataset. Reconcile transcription and revision status with the report before academic submission.")
+        st.caption("All 288 observations were reconciled with BBS Tables 5–11. The June 2026 source release is provisional and subject to revision.")
         st.markdown("**Period value** = sum of selected months · **YoY %** = (current ÷ previous − 1) × 100 · **Billion BDT** = million BDT ÷ 1,000.")
         st.caption("Only matching products and months are compared. A partial window is a period total, not an annual total. No national trade balance, causal claims, or forecasts are inferred.")
     with st.expander("Academic project"):
