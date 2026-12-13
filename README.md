@@ -7,6 +7,7 @@
 | Academic detail | Information |
 |---|---|
 | Student | Thay Thay Wong |
+| ID | 252-58-058 | 
 | Program | BBA in Accounting, Department of Accounting |
 | Institution | Daffodil International University |
 | Semester | 5th semester |
